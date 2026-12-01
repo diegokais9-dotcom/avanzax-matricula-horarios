@@ -1,4 +1,4 @@
-[manual-de-usuario.md](https://github.com/user-attachments/files/35679019/manual-de-usuario.md)
+
 # Manual de usuario de GitHub: Avanzax matrícula y horarios
 
 Este manual explica cómo usar los archivos del repositorio y el flujo de trabajo en GitHub. El Instituto Avanzax es una institución ficticia y todos los datos son de prueba.
